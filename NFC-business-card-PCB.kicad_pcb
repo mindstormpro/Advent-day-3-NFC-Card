@@ -870,6 +870,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2296"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4501d15f-a657-4e81-8235-4ff8634a8c10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/3cd48d98-f897-4999-954f-39dad20afc51")
 		(sheetname "/")
@@ -1402,6 +1415,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C23182 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "93d7ab23-adc6-448f-9cd3-18bd6d53e21f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/56de1de3-0ca9-43d4-b7fb-3669290bb935")
 		(sheetname "/")
@@ -1559,6 +1586,20 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "98d5cf11-cf10-4ac0-9e8d-ad26813526cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C21120"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8d0ad70b-3b11-4dbe-b897-53792c06e09f")
 			(effects
 				(font
 					(size 1 1)
