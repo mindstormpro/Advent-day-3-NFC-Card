@@ -6,6 +6,6 @@ I also made the entire thing compatible with a lanyard if you want to wear it ar
 `bom.csv` and `gerbers.zip` have everything you need to make it theoretically.
 
 
-![3d model](images/3d.png)
-![pcb](images/pcb.png)
-![schem](images/schem.png)
+![3d model](images/3d.png)  
+![pcb](images/pcb.png)  
+![schem](images/schem.png)  
