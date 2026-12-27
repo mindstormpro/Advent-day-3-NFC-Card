@@ -11,7 +11,7 @@ I also made the entire thing compatible with a lanyard if you want to wear it ar
 - 1x `C1` capacitor (220nh), LCSC part num is `C21120`, price is `$0.01`
 - 1x `D1` White LED :3, LCSC part num is `C2296`, price is `$0.02`
 - 1x `R1` resistor (47 (insert horseshoe here) ohms), LCSC part num is `C23182`, price is `$0.01`
-- 1x `U1` NFC chip, part num is `C710403`, price is `$0.55`
+- 1x `U1` NFC chip, part num is `C710403`, price is `$0.55`  
 
 ![3d model](images/3d.png)  
 ![pcb](images/pcb.png)  
