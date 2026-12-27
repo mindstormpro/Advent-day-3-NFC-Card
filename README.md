@@ -13,6 +13,6 @@ I also made the entire thing compatible with a lanyard if you want to wear it ar
 - 1x `R1` resistor (47 (insert horseshoe here) ohms), LCSC part num is `C23182`
 - 1x `U1` NFC chip, part num is `C710403`
 
-![3d model](images/3d.png)
-![[pcb](images/pcb.png)]
-![[schem](images/schem.png)]
+![3d model](images/3d.png)  
+![pcb](images/pcb.png)  
+![schem](images/schem.png)  
